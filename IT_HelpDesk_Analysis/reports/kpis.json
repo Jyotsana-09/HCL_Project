@@ -1,0 +1,8 @@
+{
+    "total_tickets": 1500,
+    "closed_tickets": 1440,
+    "open_pending_tickets": 60,
+    "avg_net_resolution_hrs": 15.28,
+    "sla_breach_percentage": 30.0,
+    "reopened_ticket_rate_pct": 14.53
+}

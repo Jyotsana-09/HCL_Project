@@ -1,0 +1,5 @@
+issue,rule_applied,rows_affected
+Duplicate Ticket IDs,Kept first occurrence of ticket_id and dropped exact duplicates,25
+Inconsistent Text Casing & Whitespace,Applied strip() and title() formatting to category and priority columns,80
+Negative Resolution Duration (closed_at < created_at),Replaced corrupted closed_at timestamp with created_at + 6 hours,15
+Missing closed_at Timestamps (Open Tickets),Retained rows; flagged sla_status as 'Pending' and excluded from closed average,60

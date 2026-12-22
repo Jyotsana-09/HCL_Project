@@ -1,0 +1,5 @@
+priority,sla_hours,escalation_level
+Critical,4,Tier 3
+High,8,Tier 2
+Medium,24,Tier 1
+Low,48,Tier 1

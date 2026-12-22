@@ -1,0 +1,5 @@
+priority,total_tickets,avg_resolution_hrs,breached_count,breach_pct
+Critical,160,4.28,62,39.24
+High,404,7.25,147,37.5
+Medium,648,16.37,164,26.67
+Low,288,30.61,59,21.45

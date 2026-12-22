@@ -1,0 +1,9 @@
+agent_name,team,tickets_handled,avg_resolution_hrs,sla_breaches
+Sneha Iyer,Access & Security,175,14.74,46
+Ananya Gupta,Software Support,171,16.17,47
+Vikram Singh,Network & Infra,166,16.79,49
+Kabir Das,Hardware Desk,200,14.76,51
+Priya Verma,Software Support,177,14.95,55
+Aarav Sharma,Network & Infra,180,15.39,58
+Meera Joshi,Access & Security,193,14.41,63
+Rohan Nair,Hardware Desk,178,15.27,63
